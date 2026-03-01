@@ -252,9 +252,13 @@ A curated list of awesome deep learning applications in the field of computation
 
 - **2017-12** | Predicting enhancers with deep convolutional neural networks | *Xu Min, Wanwen Zeng, Shengquan Chen, Ning Chen, Ting Chen and Rui Jiang* | [BMC Bioinformatics](https://doi.org/10.1186/s12859-017-1878-3)
 
+- **2018-03** | The iNaturalist Species Classification and Detection Dataset | *Grant Van Horn, Oisin Mac Aodha, Yang Song, Yin Cui, Chen Sun, Alex Shepard, Hartwig Adam, Pietro Perona, Serge Belongie* | [CVPR 2018](https://arxiv.org/abs/1707.06642) | [demo](https://www.inaturalist.org/pages/computer_vision_demo)
+
 - **2018-06** | Convolutional neural networks for classification of alignments of non-coding RNA sequences | *Genta Aoki, Yasubumi Sakakibara* | [Bioinformatics](https://doi.org/10.1093/bioinformatics/bty228)
 
 - **2019-02** | DeepRibo: a neural network for precise gene annotation of prokaryotes by combining ribosome profiling signal and binding site patterns | *Jim Clauwaert, Gerben Menschaert, Willem Waegeman* | [Nucleic Acids Research](https://doi.org/10.1093/nar/gkz061)
+
+- **Fishial Recognition** | Open-source aquatic species identification using deep learning, covering 3,000+ fish species with a public API | [code](https://github.com/fishial/fish-identification) | [API](https://fishial.ai)
 
 ### Contribution
 
