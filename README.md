@@ -264,6 +264,12 @@ A curated list of awesome deep learning applications in the field of computation
 
 - **2026-06** | DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology | *Kalin Nonchev et al.* | [medRxiv](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1) | [code](https://github.com/ratschlab/DeepSpotM)
 
+- **2026-11** | Virtual spatial transcriptomics links kidney histopathology to disease-associated molecular programs | *Kalin Nonchev et al.* | [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1) | [code](https://github.com/ratschlab/projects2026-kidney-kpmp-analysis)
+
+- **2026-11** | KPMP virtual spatial transcriptomics atlas: DeepSpot-M predicted spatial gene expression (19,338 genes) for 1,534 H&E kidney biopsy slides from 476 KPMP participants | *Kalin Nonchev et al.* | [Hugging Face](https://huggingface.co/datasets/ratschlab/KPMP_virtual_spatial_transcriptomics_atlas) | [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)
+
+- **2026-11** | KPMP Xenium virtual spatial transcriptomics: DeepSpot-M predicted spatial gene expression (19,338 genes) for ~1.64M cells in 49 H&E sections of KPMP Xenium kidney biopsies | *Kalin Nonchev et al.* | [Hugging Face](https://huggingface.co/datasets/ratschlab/KPMP_Xenium_virtual_spatial_transcriptomics) | [medRxiv](https://www.medrxiv.org/content/10.64898/2026.11.17.26368273v1)
+
 ### Contribution
 
 Feel free to send a pull request.
