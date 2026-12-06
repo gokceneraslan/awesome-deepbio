@@ -256,6 +256,10 @@ A curated list of awesome deep learning applications in the field of computation
 
 - **2019-02** | DeepRibo: a neural network for precise gene annotation of prokaryotes by combining ribosome profiling signal and binding site patterns | *Jim Clauwaert, Gerben Menschaert, Willem Waegeman* | [Nucleic Acids Research](https://doi.org/10.1093/nar/gkz061)
 
+### Tools and MCP Servers
+
+- [PubMed Biomedical Literature MCP](https://www.mcpstamp.com/free-servers/pubmed-biomedical-literature-mcp/) - Free zero-auth Model Context Protocol server for searching PubMed abstracts and biomedical literature.
+
 ### Contribution
 
 Feel free to send a pull request.
